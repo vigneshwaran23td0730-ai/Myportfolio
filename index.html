@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vigneshwaran V | Full-Stack Developer & AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Vigneshwaran V — Full-Stack Developer & AI/ML Engineer from Puducherry, India. B.Tech CSE at Sri Venkateshwaraa College of Engineering & Technology, NES National Top 50 Innovator, Meta PyTorch Global Top 800." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== PRELOADER ====== -->
+  <div id="preloader" aria-hidden="true">
+    <div class="pre-content">
+      <div class="pre-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">VV</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <div class="pre-bar-track">
+        <div class="pre-bar" id="pre-bar"></div>
+      </div>
+      <p class="pre-label" id="pre-label">Initializing portfolio...</p>
+    </div>
+  </div>
+
+  <!-- ====== INTERACTIVE ORANGE & BLUE DUAL-RING CURSOR ====== -->
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true">
+    <div class="cursor-ring-inner"></div>
+    <div class="cursor-ring-dashed"></div>
+  </div>
+  <div id="cursor-ripple" aria-hidden="true"></div>
+
+  <!-- ====== SCROLL PROGRESS ====== -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ====== AURORA BLOBS ====== -->
+  <div class="aurora-blob ab-1" aria-hidden="true"></div>
+  <div class="aurora-blob ab-2" aria-hidden="true"></div>
+  <div class="aurora-blob ab-3" aria-hidden="true"></div>
+
+  <!-- ====== TOAST NOTIFICATION ====== -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <i class="fas fa-check-circle"></i>
+    <span id="toast-msg">Copied!</span>
+  </div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">Vigneshwaran V</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">Awards</a></li>
+        <li><a href="#leadership" class="nav-link" data-section="leadership">Leadership</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certs</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="resume.pdf" target="_blank" class="nav-resume-btn" download="Vigneshwaran_V_Resume.pdf">
+          <i class="fas fa-file-pdf"></i> Resume
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Available for Full-Stack &amp; AI/ML Roles</span>
+        </div>
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">
+          <span class="name-line">Vigneshwaran</span>
+          <span class="name-line accent">V.</span>
+        </h1>
+        <div class="hero-typewriter">
+          <span class="typewriter-prefix">I engineer </span>
+          <span class="typewriter-text" id="typewriter"></span>
+          <span class="typewriter-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          Full-Stack Developer &amp; AI/ML Engineer from <strong>Puducherry, India</strong>. Final-year Computer Science Engineering student at SVCET building production-grade web systems and applied intelligence solutions. 
+          <span class="hero-highlight">National Top 50 Innovator</span> · <span class="hero-highlight">Meta PyTorch Global Top 800</span> · <span class="hero-highlight">Best Research Paper Awardee</span>.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">8.65</span>
+            <span class="stat-label">B.Tech CGPA</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">Top 50</span>
+            <span class="stat-label">NES National</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">Top 800</span>
+            <span class="stat-label">Global PyTorch</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">300+</span>
+            <span class="stat-label">Users in Prod</span>
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i>
+            View Projects
+          </a>
+          <a href="#experience" class="btn btn-secondary">
+            <i class="fas fa-briefcase"></i>
+            Work Experience
+          </a>
+          <a href="resume.pdf" target="_blank" class="btn btn-ghost" download="Vigneshwaran_V_Resume.pdf">
+            <i class="fas fa-download"></i>
+            Get Resume
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/vigneshwaran23td0730-ai" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/vigneshwaran-v" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:vigneshwaran.tech.v@gmail.com" class="social-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+918754984330" class="social-link" aria-label="Phone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Modern Professional Portrait Card Showcase (No spinning circle rings) -->
+      <div class="hero-visual">
+        <div class="portrait-card-container">
+          <div class="portrait-ambient-glow"></div>
+          
+          <div class="portrait-glass-card">
+            <div class="portrait-card-header">
+              <div class="window-controls">
+                <span class="wc-dot red"></span>
+                <span class="wc-dot yellow"></span>
+                <span class="wc-dot green"></span>
+              </div>
+              <div class="portrait-location-tag">
+                <i class="fas fa-map-marker-alt"></i> Puducherry, India
+              </div>
+            </div>
+
+            <div class="portrait-image-frame">
+              <img src="assets/profile.jpg" alt="Vigneshwaran V — Full-Stack & AI Engineer" class="portrait-photo" />
+              <div class="portrait-image-overlay"></div>
+            </div>
+
+            <div class="portrait-card-footer">
+              <div class="pcf-profile-info">
+                <h4 class="pcf-name">Vigneshwaran V</h4>
+                <p class="pcf-role">Full-Stack &amp; AI/ML Engineer</p>
+              </div>
+              <div class="pcf-status-pill">
+                <span class="live-dot"></span> Open to Work
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 // About Me</span>
+        <h2 class="section-title">Engineering with Purpose</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-info">
+          <p class="about-lead">
+            I'm <strong>Vigneshwaran V</strong>, a final-year <strong>B.Tech Computer Science &amp; Engineering</strong> student at 
+            <strong>Sri Venkateshwaraa College of Engineering &amp; Technology (SVCET), Puducherry</strong> (Class of 2027) with a CGPA of <strong>8.65 / 10</strong>.
+          </p>
+          <p class="about-body">
+            Based in <strong>Puducherry, India</strong>, I specialize in combining robust full-stack software architecture with applied artificial intelligence and machine learning. 
+            My work focuses on building high-impact platforms—from emergency healthcare coordination using reinforcement learning to offline-first diagnostic systems for rural communities.
+          </p>
+          <p class="about-body">
+            In my software engineering internship at <strong>One Yes Infotech</strong>, I architected and deployed a production EdTech platform serving 300+ active users, optimizing backend queries and API response times by <strong>40%</strong>. 
+            As <strong>Student Chairperson of the CSI Student Chapter</strong> and student representative with Yi Puducherry, I balance technical excellence with team leadership.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <span class="detail-label">Education</span>
+                <span class="detail-value">B.Tech CSE — SVCET, Puducherry (2027)</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-star"></i>
+              <div>
+                <span class="detail-label">Academic Record</span>
+                <span class="detail-value">8.65 / 10 CGPA</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Puducherry, India</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <span class="detail-label">Direct Email</span>
+                <span class="detail-value">vigneshwaran.tech.v@gmail.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-cards">
+          <div class="about-card ac-1">
+            <div class="ac-icon"><i class="fas fa-layer-group"></i></div>
+            <h3>Full-Stack Architecture</h3>
+            <p>End-to-end applications with React 18, Node.js, Express, Flask, and PostgreSQL. Production experience with 300+ users &amp; 40% query performance optimization.</p>
+          </div>
+          <div class="about-card ac-2">
+            <div class="ac-icon"><i class="fas fa-brain"></i></div>
+            <h3>Applied AI &amp; ML</h3>
+            <p>Reinforcement learning (Q-learning), predictive time-series modeling with LightGBM/DeepAR, PyTorch deep learning, and intelligent agentic pipelines.</p>
+          </div>
+          <div class="about-card ac-3">
+            <div class="ac-icon"><i class="fas fa-heartbeat"></i></div>
+            <h3>Healthcare Innovation</h3>
+            <p>Emergency ambulance routing systems, hospital bed occupancy forecasting, and offline-first telemedicine PWAs recognized at national level.</p>
+          </div>
+          <div class="about-card ac-4">
+            <div class="ac-icon"><i class="fas fa-users-cog"></i></div>
+            <h3>Leadership &amp; Community</h3>
+            <p>CSI Student Chapter Chairperson at SVCET Puducherry, Yi Puducherry executive member, driving hackathons, workshops, and student mentorship.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience Section -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 // Experience</span>
+        <h2 class="section-title">Professional Experience</h2>
+      </div>
+
+      <div class="experience-timeline">
+        <!-- Experience Card 1 -->
+        <div class="exp-card" data-aos>
+          <div class="exp-header">
+            <div class="exp-role-wrap">
+              <div class="exp-icon"><i class="fas fa-laptop-code"></i></div>
+              <div>
+                <h3 class="exp-role">Full Stack Developer Intern</h3>
+                <span class="exp-company">One Yes Infotech Solutions</span>
+              </div>
+            </div>
+            <div class="exp-meta">
+              <span class="exp-badge">Internship</span>
+              <span class="exp-location"><i class="fas fa-map-marker-alt"></i> Puducherry / Chennai</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Architected, built, and deployed an end-to-end EdTech web application serving over <strong>300 active users in production</strong>.
+          </p>
+          <ul class="exp-bullets">
+            <li><strong>40% Backend Performance Boost:</strong> Profiling and restructuring PostgreSQL queries, connection pooling, and payload caching reduced average API response time from 2.0s to 1.2s.</li>
+            <li><strong>Security &amp; Auth:</strong> Implemented stateless JWT authentication and granular Role-Based Access Control (RBAC) protecting learner records and role-restricted modules.</li>
+            <li><strong>Full-Stack Delivery:</strong> Built modular React 18 UI components, responsive state management, and robust Node.js/Express REST micro-endpoints.</li>
+          </ul>
+          <div class="exp-tech-tags">
+            <span class="etag">React 18</span>
+            <span class="etag">Node.js</span>
+            <span class="etag">Express.js</span>
+            <span class="etag">PostgreSQL</span>
+            <span class="etag">JWT &amp; RBAC</span>
+            <span class="etag">REST APIs</span>
+          </div>
+        </div>
+
+        <!-- Experience Card 2 -->
+        <div class="exp-card" data-aos>
+          <div class="exp-header">
+            <div class="exp-role-wrap">
+              <div class="exp-icon"><i class="fas fa-users-cog"></i></div>
+              <div>
+                <h3 class="exp-role">Student Chairperson &amp; Tech Lead</h3>
+                <span class="exp-company">Computer Society of India (CSI) — SVCET Chapter</span>
+              </div>
+            </div>
+            <div class="exp-meta">
+              <span class="exp-badge">Leadership</span>
+              <span class="exp-location"><i class="fas fa-university"></i> SVCET Puducherry</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Directing student technical development, overseeing coding events, bootcamps, and developer outreach across the institution.
+          </p>
+          <ul class="exp-bullets">
+            <li>Spearheaded college-wide hackathons and technical symposiums engaging 200+ engineering students.</li>
+            <li>Instituted a peer coding mentorship program pairing senior developers with juniors in competitive programming and web fundamentals.</li>
+            <li>Represented the department in institutional planning and coordinated guest workshops by tech industry leaders.</li>
+          </ul>
+          <div class="exp-tech-tags">
+            <span class="etag">Technical Leadership</span>
+            <span class="etag">Mentorship</span>
+            <span class="etag">Event Architecture</span>
+            <span class="etag">Public Speaking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 // Technical Arsenal</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+      </div>
+      <div class="skills-tabs">
+        <button class="skill-tab active" data-tab="fullstack">Full-Stack &amp; Web</button>
+        <button class="skill-tab" data-tab="ai">AI, ML &amp; Data</button>
+        <button class="skill-tab" data-tab="languages">Languages</button>
+        <button class="skill-tab" data-tab="tools">Cloud &amp; DevOps</button>
+      </div>
+
+      <div class="skills-panels">
+        <!-- Full-Stack & Web -->
+        <div class="skills-panel active" id="tab-fullstack">
+          <div class="skill-modern-grid">
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-react spc-icon react-color"></i>
+                <span class="spc-tag level-core">Production</span>
+              </div>
+              <h4>React 18</h4>
+              <p>Hooks, context architecture, component state, SPA routing, performance optimization.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-node-js spc-icon node-color"></i>
+                <span class="spc-tag level-core">Production</span>
+              </div>
+              <h4>Node.js &amp; Express</h4>
+              <p>RESTful APIs, middleware architecture, JWT authentication, connection pooling.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-database spc-icon pg-color"></i>
+                <span class="spc-tag level-core">Production</span>
+              </div>
+              <h4>PostgreSQL &amp; SQL</h4>
+              <p>Relational schema design, query optimization, indexing, ACID transactions.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-flask spc-icon flask-color"></i>
+                <span class="spc-tag level-adv">Advanced</span>
+              </div>
+              <h4>Flask &amp; FastAPI</h4>
+              <p>Lightweight microservices, ML model inference endpoints, asynchronous request handling.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-cube spc-icon three-color"></i>
+                <span class="spc-tag level-prof">Interactive</span>
+              </div>
+              <h4>Three.js &amp; WebGL</h4>
+              <p>3D scene composition, shaders, interactive 360° cameras for VR and web models.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-html5 spc-icon html-color"></i>
+                <span class="spc-tag level-core">Production</span>
+              </div>
+              <h4>HTML5 &amp; Modern CSS</h4>
+              <p>Semantic HTML5, CSS Grid/Flexbox, glassmorphism, responsive animations.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI & ML -->
+        <div class="skills-panel" id="tab-ai">
+          <div class="skill-modern-grid">
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-fire spc-icon torch-color"></i>
+                <span class="spc-tag level-core">Global Top 800</span>
+              </div>
+              <h4>PyTorch</h4>
+              <p>Deep neural networks, transfer learning, tensor operations, custom training pipelines.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-robot spc-icon rl-color"></i>
+                <span class="spc-tag level-adv">Research</span>
+              </div>
+              <h4>Reinforcement Learning</h4>
+              <p>Q-Learning, dynamic routing optimization, agent-environment simulations for dispatch.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-chart-line spc-icon ml-color"></i>
+                <span class="spc-tag level-adv">Advanced</span>
+              </div>
+              <h4>LightGBM &amp; DeepAR</h4>
+              <p>Time-series forecasting, hospital bed occupancy modeling, tabular gradient boosting.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-brain spc-icon tf-color"></i>
+                <span class="spc-tag level-adv">Advanced</span>
+              </div>
+              <h4>Scikit-Learn &amp; ML</h4>
+              <p>Classification, regression, cross-validation, feature engineering, predictive hazard modeling.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-project-diagram spc-icon adk-color"></i>
+                <span class="spc-tag level-core">Hackathon Winner</span>
+              </div>
+              <h4>Agentic AI &amp; Automation</h4>
+              <p>Google ADK, N8N orchestration, LangChain, autonomous GitHub workflow agents.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-eye spc-icon cv-color"></i>
+                <span class="spc-tag level-prof">Proficient</span>
+              </div>
+              <h4>Computer Vision &amp; GIS</h4>
+              <p>OpenCV image processing, geospatial GIS coordinate data mapping for hazard tracking.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Languages -->
+        <div class="skills-panel" id="tab-languages">
+          <div class="skill-modern-grid">
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-python spc-icon py-color"></i>
+                <span class="spc-tag level-core">Primary</span>
+              </div>
+              <h4>Python</h4>
+              <p>Object-oriented Python, scientific compute (NumPy/Pandas), ML frameworks, backend scripting.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-js-square spc-icon js-color"></i>
+                <span class="spc-tag level-core">Primary</span>
+              </div>
+              <h4>JavaScript (ES6+)</h4>
+              <p>Async/await, closures, modern functional patterns, event loop, DOM manipulation.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-code spc-icon cpp-color"></i>
+                <span class="spc-tag level-adv">Data Structures</span>
+              </div>
+              <h4>C / C++</h4>
+              <p>Memory management, pointers, algorithmic problem solving, core computer science.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-java spc-icon java-color"></i>
+                <span class="spc-tag level-prof">Proficient</span>
+              </div>
+              <h4>Java</h4>
+              <p>OOP principles, collections framework, multi-threading, enterprise backend fundamentals.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-table spc-icon sql-color"></i>
+                <span class="spc-tag level-core">Database</span>
+              </div>
+              <h4>SQL</h4>
+              <p>Complex joins, subqueries, aggregation, stored procedures, execution plan analysis.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-git-alt spc-icon git-color"></i>
+                <span class="spc-tag level-core">Version Control</span>
+              </div>
+              <h4>Git &amp; Shell</h4>
+              <p>Branching strategies, PR reviews, interactive rebase, CLI scripting and automation.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools & Cloud -->
+        <div class="skills-panel" id="tab-tools">
+          <div class="skill-modern-grid">
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-docker spc-icon docker-color"></i>
+                <span class="spc-tag level-adv">Containerization</span>
+              </div>
+              <h4>Docker</h4>
+              <p>Container builds, Docker Compose, multi-stage microservice deployment isolation.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-aws spc-icon aws-color"></i>
+                <span class="spc-tag level-adv">Cloud</span>
+              </div>
+              <h4>AWS Essentials</h4>
+              <p>EC2 compute instances, S3 object storage, IAM access control, deployment pipelines.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-fire-alt spc-icon fire-color"></i>
+                <span class="spc-tag level-core">Production</span>
+              </div>
+              <h4>Firebase</h4>
+              <p>Realtime Database, Firestore, authentication services, hosting, cloud functions.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-shield-alt spc-icon sec-color"></i>
+                <span class="spc-tag level-core">Security</span>
+              </div>
+              <h4>JWT &amp; Security</h4>
+              <p>Stateless auth tokens, refresh cycles, RBAC policy enforcement, input sanitization.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fas fa-vial spc-icon postman-color"></i>
+                <span class="spc-tag level-core">API Testing</span>
+              </div>
+              <h4>Postman &amp; Swagger</h4>
+              <p>REST API documentation, endpoint test suites, environment variable scripting.</p>
+            </div>
+            <div class="skill-pill-card">
+              <div class="spc-top">
+                <i class="fab fa-figma spc-icon figma-color"></i>
+                <span class="spc-tag level-prof">UI/UX</span>
+              </div>
+              <h4>Figma</h4>
+              <p>Wireframing, UI prototyping, responsive grid systems, developer handoff specs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 // Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI &amp; ML</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="filter-btn" data-filter="awards">Award Winners</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- Project 1: Healthcare Emergency Coordination Platform -->
+        <div class="project-card featured" data-cat="ai fullstack awards" data-aos>
+          <div class="project-badge gold-badge"><i class="fas fa-trophy"></i> Best Research Paper Award 2026</div>
+          <div class="project-top">
+            <div class="project-icon pi-health"><i class="fas fa-hospital-alt"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" class="plink" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="resume.pdf" target="_blank" class="plink" aria-label="Research Info"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Healthcare Emergency Coordination Platform</h3>
+          <p class="project-desc">
+            End-to-end intelligent emergency platform featuring reinforcement learning (Q-learning) for dynamic ambulance dispatch that cuts response delays by 35%. 
+            Integrates LightGBM and DeepAR time-series forecasting for real-time hospital bed occupancy and triage management.
+          </p>
+          <div class="project-highlights">
+            <span class="ph-chip"><i class="fas fa-bolt"></i> 35% Faster Dispatch</span>
+            <span class="ph-chip"><i class="fas fa-chart-line"></i> DeepAR Forecasting</span>
+          </div>
+          <div class="project-tags">
+            <span class="ptag">Python</span>
+            <span class="ptag">Reinforcement Learning</span>
+            <span class="ptag">LightGBM</span>
+            <span class="ptag">React</span>
+            <span class="ptag">Flask</span>
+            <span class="ptag">GIS</span>
+          </div>
+        </div>
+
+        <!-- Project 2: One Yes EdTech Platform -->
+        <div class="project-card featured" data-cat="fullstack" data-aos>
+          <div class="project-badge blue-badge"><i class="fas fa-server"></i> Production Deployed (300+ Users)</div>
+          <div class="project-top">
+            <div class="project-icon pi-erp"><i class="fas fa-graduation-cap"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" class="plink" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">One Yes Production EdTech Platform</h3>
+          <p class="project-desc">
+            Architected and launched a full-stack educational platform serving 300+ active users at One Yes Infotech. 
+            Optimized backend PostgreSQL indexes, connection pooling, and API caching, achieving a verifiable <strong>40% query performance acceleration</strong>.
+          </p>
+          <div class="project-highlights">
+            <span class="ph-chip"><i class="fas fa-users"></i> 300+ Active Users</span>
+            <span class="ph-chip"><i class="fas fa-tachometer-alt"></i> 40% Latency Drop</span>
+          </div>
+          <div class="project-tags">
+            <span class="ptag">React 18</span>
+            <span class="ptag">Node.js</span>
+            <span class="ptag">Express.js</span>
+            <span class="ptag">PostgreSQL</span>
+            <span class="ptag">JWT / RBAC</span>
+          </div>
+        </div>
+
+        <!-- Project 3: AI Rockfall Prediction & Alert System -->
+        <div class="project-card" data-cat="ai awards" data-aos>
+          <div class="project-badge gold-badge"><i class="fas fa-medal"></i> NES National Top 50</div>
+          <div class="project-top">
+            <div class="project-icon pi-ai"><i class="fas fa-mountain"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" class="plink" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">AI Rockfall Prediction &amp; Alert System</h3>
+          <p class="project-desc">
+            Predictive machine learning hazard detection system synthesizing geospatial GIS data, geological surveys, and climate sensors to forecast rockfall risks and dispatch automated alerts.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">Python</span>
+            <span class="ptag">Scikit-Learn</span>
+            <span class="ptag">GIS Telemetry</span>
+            <span class="ptag">TensorFlow</span>
+          </div>
+        </div>
+
+        <!-- Project 4: AI Sangevani — Rural Healthcare PWA -->
+        <div class="project-card" data-cat="ai fullstack awards" data-aos>
+          <div class="project-badge gold-badge"><i class="fas fa-medal"></i> NES National Top 50</div>
+          <div class="project-top">
+            <div class="project-icon pi-agent"><i class="fas fa-heartbeat"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" class="plink" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">AI Sangevani (Rural Healthcare Diagnostic)</h3>
+          <p class="project-desc">
+            Offline-first Progressive Web Application delivering AI-guided triage, diagnostic checklists, and telemedicine connectivity tailored for remote and underserved healthcare centers.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">React PWA</span>
+            <span class="ptag">Python</span>
+            <span class="ptag">Offline-First</span>
+            <span class="ptag">Firebase</span>
+          </div>
+        </div>
+
+        <!-- Project 5: MedAlloc-RL (Meta PyTorch OpenEnv Hackathon) -->
+        <div class="project-card" data-cat="ai awards" data-aos>
+          <div class="project-badge purple-badge"><i class="fas fa-globe"></i> Global Top 800 / 31,000+</div>
+          <div class="project-top">
+            <div class="project-icon pi-torch"><i class="fas fa-fire"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" class="plink" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">MedAlloc-RL (Hospital Resource Triage)</h3>
+          <p class="project-desc">
+            Deep reinforcement learning framework built on PyTorch for dynamic ICU bed allocation and multi-facility hospital resource optimization, developed for the Meta PyTorch OpenEnv Hackathon.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">PyTorch</span>
+            <span class="ptag">Deep RL</span>
+            <span class="ptag">Python</span>
+            <span class="ptag">Simulation</span>
+          </div>
+        </div>
+
+        <!-- Project 6: Autonomous Agentic GitHub Agent -->
+        <div class="project-card" data-cat="ai awards" data-aos>
+          <div class="project-badge gold-badge"><i class="fas fa-trophy"></i> Hackathon Winner 2025</div>
+          <div class="project-top">
+            <div class="project-icon pi-agent"><i class="fas fa-robot"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" class="plink" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Autonomous Agentic GitHub Dev Agent</h3>
+          <p class="project-desc">
+            Awarded Best Technical Approach at Agentic AI Hackathon 2025. Autonomous multi-agent pipeline leveraging Google ADK and N8N to monitor PRs, triage issues, run tests, and generate automated code fixes.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">Google ADK</span>
+            <span class="ptag">N8N</span>
+            <span class="ptag">Multi-Agent</span>
+            <span class="ptag">Automation</span>
+          </div>
+        </div>
+
+        <!-- Project 7: Virtual Herbal Garden -->
+        <div class="project-card" data-cat="fullstack" data-aos>
+          <div class="project-badge cyan-badge"><i class="fas fa-vr-cardboard"></i> XR / 3D Experience</div>
+          <div class="project-top">
+            <div class="project-icon pi-vr"><i class="fas fa-seedling"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" class="plink" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Virtual Herbal Garden (3D Botanical XR)</h3>
+          <p class="project-desc">
+            Interactive WebGL 360° virtual botanical exploration system. Features detailed 3D plant specimens, interactive medicinal breakdowns, and immersive spatial learning built with Three.js and React.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">React</span>
+            <span class="ptag">Three.js</span>
+            <span class="ptag">WebGL</span>
+            <span class="ptag">3D Shaders</span>
+          </div>
+        </div>
+
+        <!-- Project 8: ERP Campus Connect -->
+        <div class="project-card" data-cat="fullstack" data-aos>
+          <div class="project-badge blue-badge"><i class="fas fa-building"></i> Enterprise Web System</div>
+          <div class="project-top">
+            <div class="project-icon pi-erp"><i class="fas fa-university"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" class="plink" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">ERP Campus Connect Management</h3>
+          <p class="project-desc">
+            Comprehensive institutional campus management platform featuring role-based student record maintenance, academic tracking, attendance reporting, and Dockerized deployment.
+          </p>
+          <div class="project-tags">
+            <span class="ptag">React</span>
+            <span class="ptag">Node.js</span>
+            <span class="ptag">PostgreSQL</span>
+            <span class="ptag">Docker</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 // Honors</span>
+        <h2 class="section-title">Milestones &amp; Recognitions</h2>
+      </div>
+      <div class="achievements-timeline">
+
+        <div class="ach-item" data-aos>
+          <div class="ach-connector">
+            <div class="ach-dot ach-gold"></div>
+            <div class="ach-line"></div>
+          </div>
+          <div class="ach-card">
+            <div class="ach-icon ai-gold"><i class="fas fa-award"></i></div>
+            <div class="ach-content">
+              <div class="ach-meta">
+                <span class="ach-date"><i class="fas fa-calendar-alt"></i> 2026</span>
+                <span class="ach-type">International Conference</span>
+              </div>
+              <h3>Best Research Paper Award — Healthcare Emergency Platform</h3>
+              <p>Awarded for innovative paper proposing reinforcement learning-based ambulance dispatch and LightGBM bed forecasting for resource triage under dynamic municipal constraints.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ach-item" data-aos>
+          <div class="ach-connector">
+            <div class="ach-dot ach-gold"></div>
+            <div class="ach-line"></div>
+          </div>
+          <div class="ach-card">
+            <div class="ach-icon ai-gold"><i class="fas fa-trophy"></i></div>
+            <div class="ach-content">
+              <div class="ach-meta">
+                <span class="ach-date"><i class="fas fa-calendar-alt"></i> April 2026</span>
+                <span class="ach-type">National Competition</span>
+              </div>
+              <h3>NES Innovation Awards 2026 — 2 Projects in National Top 50</h3>
+              <p><strong>Two independent innovations</strong> (AI Rockfall Prediction System &amp; AI Sangevani Healthcare PWA) selected into the <strong>National Top 50</strong> out of 700+ competing submissions across India.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ach-item" data-aos>
+          <div class="ach-connector">
+            <div class="ach-dot ach-purple"></div>
+            <div class="ach-line"></div>
+          </div>
+          <div class="ach-card">
+            <div class="ach-icon ai-purple"><i class="fas fa-fire"></i></div>
+            <div class="ach-content">
+              <div class="ach-meta">
+                <span class="ach-date"><i class="fas fa-calendar-alt"></i> May 2026</span>
+                <span class="ach-type">Global Hackathon</span>
+              </div>
+              <h3>Meta PyTorch OpenEnv Hackathon — Global Top 800</h3>
+              <p>Ranked in the <strong>Top 800 out of 31,000+ teams globally</strong>. Engineered MedAlloc-RL, a reinforcement learning model for adaptive hospital resource scheduling.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ach-item" data-aos>
+          <div class="ach-connector">
+            <div class="ach-dot ach-gold"></div>
+            <div class="ach-line"></div>
+          </div>
+          <div class="ach-card">
+            <div class="ach-icon ai-gold"><i class="fas fa-medal"></i></div>
+            <div class="ach-content">
+              <div class="ach-meta">
+                <span class="ach-date"><i class="fas fa-calendar-alt"></i> December 2025</span>
+                <span class="ach-type">Hackathon Winner</span>
+              </div>
+              <h3>Best Technical Approach — Agentic AI Hackathon 2025</h3>
+              <p>Awarded top prize for the most robust technical implementation, building an autonomous agentic GitHub automation pipeline with Google ADK.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ach-item" data-aos>
+          <div class="ach-connector">
+            <div class="ach-dot ach-silver"></div>
+            <div class="ach-line"></div>
+          </div>
+          <div class="ach-card">
+            <div class="ach-icon ai-silver"><i class="fas fa-certificate"></i></div>
+            <div class="ach-content">
+              <div class="ach-meta">
+                <span class="ach-date"><i class="fas fa-calendar-alt"></i> June 2024</span>
+                <span class="ach-type">Government / AICTE</span>
+              </div>
+              <h3>AICTE IDE Bootcamp — PSNA College Dindigul</h3>
+              <p>Completed prestigious residential innovation bootcamp sponsored by the Ministry of Education &amp; AICTE, focusing on product scalability and enterprise design.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ach-item" data-aos>
+          <div class="ach-connector">
+            <div class="ach-dot ach-blue"></div>
+            <div class="ach-line"></div>
+          </div>
+          <div class="ach-card">
+            <div class="ach-icon ai-blue"><i class="fas fa-flag"></i></div>
+            <div class="ach-content">
+              <div class="ach-meta">
+                <span class="ach-date"><i class="fas fa-calendar-alt"></i> 2023 &ndash; 2025</span>
+                <span class="ach-type">National Hackathon</span>
+              </div>
+              <h3>Smart India Hackathon (SIH) &amp; College Innovation Contests</h3>
+              <p>Competed in SIH solving national challenges; secured 2nd Runner-Up in the One Yes Infotech College Innovation Challenge among 50+ inter-departmental teams.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership Section -->
+  <section class="section section-alt" id="leadership">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 // Leadership</span>
+        <h2 class="section-title">Roles &amp; Responsibilities</h2>
+      </div>
+      <div class="leadership-grid">
+
+        <div class="lead-card lc-featured" data-aos>
+          <div class="lead-icon li-csi">
+            <i class="fas fa-users-cog"></i>
+          </div>
+          <div class="lead-glow"></div>
+          <h3>Student Chairperson — CSI Chapter</h3>
+          <p>Computer Society of India Student Chapter at SVCET Puducherry — leading tech symposiums, workshops, and student developer growth.</p>
+          <div class="lead-org">
+            <i class="fas fa-university"></i>
+            <span>SVCET, Puducherry</span>
+          </div>
+        </div>
+
+        <div class="lead-card" data-aos>
+          <div class="lead-icon li-dos">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h3>Executive Member — Yi Puducherry</h3>
+          <p>Young Indians (CII) Puducherry Chapter — spearheading student engagement, innovation initiatives, and youth leadership.</p>
+          <div class="lead-org">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Yi Puducherry / CII</span>
+          </div>
+        </div>
+
+        <div class="lead-card" data-aos>
+          <div class="lead-icon li-sec">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h3>Student Council Representative</h3>
+          <p>Managing student council affairs, coordinating between departmental student bodies and university administration.</p>
+          <div class="lead-org">
+            <i class="fas fa-building"></i>
+            <span>SVCET Puducherry</span>
+          </div>
+        </div>
+
+        <div class="lead-card" data-aos>
+          <div class="lead-icon li-arts">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3>Founder — Hide &amp; Seek Arts &amp; Frames</h3>
+          <p>Entrepreneurial venture — founded a creative custom design startup combining digital craftsmanship with aesthetic framing.</p>
+          <div class="lead-org">
+            <i class="fas fa-store"></i>
+            <span>Creative Founder</span>
+          </div>
+        </div>
+
+        <div class="lead-card" data-aos>
+          <div class="lead-icon li-mag">
+            <i class="fas fa-newspaper"></i>
+          </div>
+          <h3>Department Magazine Editor</h3>
+          <p>Chief editor for the Computer Science &amp; Engineering department publication — curating tech articles, interviews, and student research.</p>
+          <div class="lead-org">
+            <i class="fas fa-book-open"></i>
+            <span>Dept of CSE, SVCET</span>
+          </div>
+        </div>
+
+        <div class="lead-card" data-aos>
+          <div class="lead-icon li-tamil">
+            <i class="fas fa-globe-asia"></i>
+          </div>
+          <h3>Thamizh Kadhir Sangamam Host</h3>
+          <p>State-level cultural coordinator and host celebrating linguistic heritage, literary expression, and regional community conferences.</p>
+          <div class="lead-org">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Puducherry &amp; Tamil Nadu</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">07 // Credentials</span>
+        <h2 class="section-title">Verified Certifications</h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card" data-aos>
+          <div class="cert-icon"><i class="fab fa-google"></i></div>
+          <h4>Google AI Essentials</h4>
+          <span class="cert-issuer">Google</span>
+        </div>
+        <div class="cert-card" data-aos>
+          <div class="cert-icon"><i class="fas fa-brain"></i></div>
+          <h4>Generative AI Fundamentals</h4>
+          <span class="cert-issuer">IBM / Coursera</span>
+        </div>
+        <div class="cert-card" data-aos>
+          <div class="cert-icon"><i class="fas fa-cogs"></i></div>
+          <h4>Blue Prism Intelligent Automation</h4>
+          <span class="cert-issuer">Blue Prism</span>
+        </div>
+        <div class="cert-card" data-aos>
+          <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+          <h4>Palo Alto Cybersecurity Basics</h4>
+          <span class="cert-issuer">Palo Alto Networks</span>
+        </div>
+        <div class="cert-card" data-aos>
+          <div class="cert-icon"><i class="fab fa-python"></i></div>
+          <h4>Python for Data Science</h4>
+          <span class="cert-issuer">IBM</span>
+        </div>
+        <div class="cert-card" data-aos>
+          <div class="cert-icon"><i class="fab fa-aws"></i></div>
+          <h4>AWS Cloud Practitioner Essentials</h4>
+          <span class="cert-issuer">Amazon Web Services</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">08 // Connect</span>
+        <h2 class="section-title">Let's Work Together</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-lead">
+            I am actively seeking Full-Stack Developer and AI/ML Engineer opportunities. 
+            Whether you want to discuss a software role, review a project, or explore collaboration — feel free to reach out directly!
+          </p>
+          <div class="contact-cards">
+            <a href="mailto:vigneshwaran.tech.v@gmail.com" class="contact-card">
+              <div class="cc-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="cc-label">Direct Email</span>
+                <span class="cc-value">vigneshwaran.tech.v@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+918754984330" class="contact-card">
+              <div class="cc-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="cc-label">Phone</span>
+                <span class="cc-value">+91 8754984330</span>
+              </div>
+            </a>
+            <div class="contact-card">
+              <div class="cc-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="cc-label">Location</span>
+                <span class="cc-value">Puducherry, India</span>
+              </div>
+            </div>
+            <a href="https://linkedin.com/in/vigneshwaran-v" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="cc-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <span class="cc-label">LinkedIn</span>
+                <span class="cc-value">linkedin.com/in/vigneshwaran-v</span>
+              </div>
+            </a>
+            <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="cc-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="cc-label">GitHub</span>
+                <span class="cc-value">github.com/vigneshwaran23td0730-ai</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="contact-resume-cta">
+            <a href="resume.pdf" target="_blank" class="btn btn-primary" download="Vigneshwaran_V_Resume.pdf">
+              <i class="fas fa-download"></i> Download B.Tech Resume (PDF)
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="cf-name">Your Name</label>
+              <input type="text" id="cf-name" placeholder="Alex Johnson" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email Address</label>
+              <input type="email" id="cf-email" placeholder="alex@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-subject">Subject</label>
+              <input type="text" id="cf-subject" placeholder="Opportunity / Project Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" rows="5" placeholder="Hi Vigneshwaran, I came across your portfolio and would love to connect..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="send-btn">
+              <i class="fas fa-paper-plane"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-text">Vigneshwaran V</span>
+          <span class="logo-bracket">/&gt;</span>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Awards</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/vigneshwaran23td0730-ai" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/vigneshwaran-v" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:vigneshwaran.tech.v@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+918754984330" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Vigneshwaran V. Puducherry, India. Crafted with precision &amp; modern engineering.</p>
+        <p class="footer-sub">Full-Stack Developer · AI/ML Engineer · B.Tech CSE (Class of 2027)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg class="btt-ring" viewBox="0 0 44 44" aria-hidden="true">
+      <defs>
+        <linearGradient id="bttGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#6c63ff"/>
+          <stop offset="100%" stop-color="#06b6d4"/>
+        </linearGradient>
+      </defs>
+      <circle class="btt-track" cx="22" cy="22" r="18"/>
+      <circle class="btt-fill" cx="22" cy="22" r="18" id="btt-fill"/>
+    </svg>
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
