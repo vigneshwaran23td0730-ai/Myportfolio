@@ -365,25 +365,27 @@
    12. PRELOADER
    =================================================== */
 (function initPreloader() {
-  const loader = document.getElementById('preloader');
-  const bar    = document.getElementById('pre-bar');
-  const label  = document.getElementById('pre-label');
+  const loader  = document.getElementById('preloader');
+  const bar     = document.getElementById('pre-bar');
+  const label   = document.getElementById('pre-label');
+  const percent = document.getElementById('pre-percent');
   if (!loader) return;
 
   const stages = [
-    'Initializing full-stack stack...',
-    'Loading AI/ML weights & models...',
-    'Connecting database connections...',
-    'Compiling interactive visual core...',
-    'Deploying Vigneshwaran V portfolio 🚀',
+    'Booting Full-Stack Architecture...',
+    'Loading PyTorch & AI/ML Inference Core...',
+    'Syncing APIs & Production Telemetry...',
+    'Calibrating Interactive Visual Matrix...',
+    'Launching Vigneshwaran V Portfolio',
   ];
 
   let progress = 0, stageIdx = -1;
 
   const tick = setInterval(() => {
-    progress += Math.random() * 20 + 8;
+    progress += Math.random() * 16 + 7;
     if (progress > 100) progress = 100;
-    bar.style.width = progress + '%';
+    if (bar) bar.style.width = progress + '%';
+    if (percent) percent.textContent = Math.round(progress) + '%';
 
     const newIdx = Math.min(Math.floor(progress / (100 / stages.length)), stages.length - 1);
     if (newIdx !== stageIdx) {
@@ -393,7 +395,7 @@
 
     if (progress >= 100) {
       clearInterval(tick);
-      setTimeout(() => loader.classList.add('loaded'), 450);
+      setTimeout(() => loader.classList.add('loaded'), 420);
     }
   }, 75);
 })();
