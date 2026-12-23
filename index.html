@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="style.css?v=6" />
+  <link rel="stylesheet" href="style.css?v=9" />
 </head>
 <body>
 
@@ -1077,8 +1077,20 @@
           <div class="lead-icon li-tamil">
             <i class="fas fa-microphone-alt"></i>
           </div>
-          <h3>State Organizer &amp; Host — AIEF, Thamizh Kadhir Sangamam</h3>
-          <p>State-level organizer and host for AIEF Thamizh Kadhir Sangamam, alongside serving as Leading Organizer for Puduvai Youth Fest 2026, Puducherry.</p>
+          <h3>State Secretary — AIEF, Thamizh Kadhir Sangamam</h3>
+          <p>Serving as State Secretary, state-level organizer, and host for AIEF Thamizh Kadhir Sangamam.</p>
+          <div class="lead-org">
+            <i class="fas fa-landmark"></i>
+            <span>AIEF · Thamizh Kadhir Sangamam</span>
+          </div>
+        </div>
+
+        <div class="lead-card" data-aos>
+          <div class="lead-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <h3>Overall Alpha Head — Puduvai Youth Fest 2026</h3>
+          <p>Serving as Overall Alpha Head, leading overall organization and coordination for Puduvai Youth Fest 2026 in Puducherry.</p>
           <div class="lead-org">
             <i class="fas fa-map-marker-alt"></i>
             <span>Puducherry · Puduvai Youth Fest 2026</span>
@@ -1106,42 +1118,174 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag">07 // Credentials</span>
-        <h2 class="section-title">Verified Certifications</h2>
+        <h2 class="section-title">Verified Certifications &amp; Credentials</h2>
+        <p class="section-subtitle">Click any credential card to preview or download the original certificate.</p>
       </div>
-      <div class="certs-grid">
-        <div class="cert-card" data-aos>
-          <div class="cert-icon"><i class="fab fa-java"></i></div>
-          <h4>Wipro Certified Student in Java</h4>
-          <span class="cert-issuer">Wipro</span>
-        </div>
-        <div class="cert-card" data-aos>
+
+      <div class="cert-filter-bar" role="tablist" aria-label="Filter certifications">
+        <button class="cert-filter-btn active" data-filter="all" type="button">All (12)</button>
+        <button class="cert-filter-btn" data-filter="internship" type="button">Virtual Internships (6)</button>
+        <button class="cert-filter-btn" data-filter="nptel" type="button">NPTEL (2)</button>
+        <button class="cert-filter-btn" data-filter="cert" type="button">Certifications (4)</button>
+        <button class="cert-filter-btn" data-filter="offer" type="button">Offer Letters (2)</button>
+      </div>
+
+      <div class="certs-grid" id="certs-grid">
+
+        <!-- NPTEL -->
+        <div class="cert-card cert-has-doc" data-aos data-cat="nptel" data-cert-title="NPTEL Silver + Elite — Cloud Computing" data-cert-issuer="NPTEL / IIT Kharagpur" data-cert-meta="Jul–Oct 2026 · 12 Weeks · Score 75% · Roll No: NPTEL26CS150S662500849" data-cert-src="assets/certificates/nptel-cloud-computing-elite-silver-2026.pdf">
+          <span class="cert-badge cert-badge-elite">Elite + Silver</span>
           <div class="cert-icon"><i class="fas fa-cloud"></i></div>
           <h4>NPTEL Silver + Elite in Cloud Computing</h4>
-          <span class="cert-issuer">NPTEL / IIT</span>
+          <span class="cert-issuer">NPTEL · IIT Kharagpur</span>
+          <span class="cert-meta">Jul–Oct 2026 · Score 75%</span>
+          <span class="cert-id">ID: NPTEL26CS150S662500849</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
         </div>
-        <div class="cert-card" data-aos>
-          <div class="cert-icon"><i class="fas fa-cogs"></i></div>
-          <h4>Blue Prism Global Certification</h4>
-          <span class="cert-issuer">Blue Prism</span>
-        </div>
-        <div class="cert-card" data-aos>
-          <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
-          <h4>Palo Alto Networks Global Certified Course</h4>
-          <span class="cert-issuer">Palo Alto Networks</span>
-        </div>
-        <div class="cert-card" data-aos>
+
+        <div class="cert-card cert-has-doc" data-aos data-cat="nptel" data-cert-title="NPTEL — Data Base Management System" data-cert-issuer="NPTEL / IIT Kharagpur" data-cert-meta="Jul–Sep 2025 · 8 Weeks · Score 47% · Roll No: NPTEL25CS145S545201133" data-cert-src="assets/certificates/nptel-dbms-2025.pdf">
+          <span class="cert-badge cert-badge-cyan">Certified</span>
           <div class="cert-icon"><i class="fas fa-database"></i></div>
-          <h4>NPTEL Database Management System</h4>
-          <span class="cert-issuer">NPTEL / IIT</span>
+          <h4>NPTEL Data Base Management System</h4>
+          <span class="cert-issuer">NPTEL · IIT Kharagpur</span>
+          <span class="cert-meta">Jul–Sep 2025 · Score 47%</span>
+          <span class="cert-id">ID: NPTEL25CS145S545201133</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
         </div>
-        <div class="cert-card" data-aos>
+
+        <!-- Virtual Internships -->
+        <div class="cert-card cert-has-doc" data-aos data-cat="internship" data-cert-title="AI in Cyber Security Virtual Internship" data-cert-issuer="AICTE · EduSkills Academy" data-cert-meta="Jun–Aug 2026 · 8 Weeks · Grade O · ID: 466c83dd5aca94632eba" data-cert-src="assets/certificates/aicte-eduskills-ai-cybersecurity-2026.pdf">
+          <span class="cert-badge cert-badge-emerald">Grade O</span>
+          <div class="cert-icon"><i class="fas fa-user-shield"></i></div>
+          <h4>AI in Cyber Security Virtual Internship</h4>
+          <span class="cert-issuer">AICTE · EduSkills Academy</span>
+          <span class="cert-meta">Jun–Aug 2026 · 8 Weeks</span>
+          <span class="cert-id">ID: 466c83dd5aca94632eba</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
+        </div>
+
+        <div class="cert-card cert-has-doc" data-aos data-cat="internship" data-cert-title="Data Science Master Virtual Internship" data-cert-issuer="AICTE · EduSkills · Altair" data-cert-meta="Jan–Mar 2026 · 10 Weeks · Grade O · ID: 41e58fc6341260f9c0b4" data-cert-src="assets/certificates/aicte-eduskills-data-science-master-altair-2026.pdf">
+          <span class="cert-badge cert-badge-emerald">Grade O</span>
+          <div class="cert-icon"><i class="fas fa-chart-line"></i></div>
+          <h4>Data Science Master Virtual Internship</h4>
+          <span class="cert-issuer">AICTE · EduSkills · Altair</span>
+          <span class="cert-meta">Jan–Mar 2026 · 10 Weeks</span>
+          <span class="cert-id">ID: 41e58fc6341260f9c0b4</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
+        </div>
+
+        <div class="cert-card cert-has-doc" data-aos data-cat="internship" data-cert-title="AI in Cyber Security — Internship Credential" data-cert-issuer="EduSkills Academy" data-cert-meta="Issued Dec 23, 2026 · 8 Weeks · ID: 2026-4679077B9A" data-cert-src="assets/certificates/eduskills-academy-ai-cybersecurity-credential-2026.pdf">
+          <span class="cert-badge cert-badge-cyan">Credential</span>
+          <div class="cert-icon"><i class="fas fa-shield-virus"></i></div>
+          <h4>AI in Cyber Security — Internship Credential</h4>
+          <span class="cert-issuer">EduSkills Academy</span>
+          <span class="cert-meta">Issued Dec 2026 · 8 Weeks</span>
+          <span class="cert-id">ID: 2026-4679077B9A</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
+        </div>
+
+        <div class="cert-card cert-has-doc" data-aos data-cat="internship" data-cert-title="Automation Developer Associate Virtual Internship" data-cert-issuer="AICTE · EduSkills · UiPath" data-cert-meta="Jul–Sep 2025 · 10 Weeks · Grade A · ID: f405f8ed833070f17758a405d51047bc" data-cert-src="assets/certificates/aicte-eduskills-automation-developer-uipath-2025.pdf">
+          <span class="cert-badge cert-badge-purple">Grade A</span>
+          <div class="cert-icon"><i class="fas fa-robot"></i></div>
+          <h4>Automation Developer Associate Virtual Internship</h4>
+          <span class="cert-issuer">AICTE · EduSkills · UiPath</span>
+          <span class="cert-meta">Jul–Sep 2025 · 10 Weeks</span>
+          <span class="cert-id">ID: f405f8ed833070f1...47bc</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
+        </div>
+
+        <div class="cert-card cert-has-doc" data-aos data-cat="internship cert" data-cert-title="Cybersecurity Virtual Internship — Palo Alto Networks" data-cert-issuer="AICTE · EduSkills · Palo Alto Networks" data-cert-meta="Jan–Mar 2025 · 10 Weeks · Grade E · ID: 93d08e8ff198747712d2be298872fd21" data-cert-src="assets/certificates/aicte-eduskills-cybersecurity-palo-alto-2025.pdf">
+          <span class="cert-badge cert-badge-cyan">Grade E</span>
+          <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+          <h4>Cybersecurity — Palo Alto Networks</h4>
+          <span class="cert-issuer">AICTE · EduSkills · Palo Alto</span>
+          <span class="cert-meta">Jan–Mar 2025 · 10 Weeks</span>
+          <span class="cert-id">ID: 93d08e8ff1987477...fd21</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
+        </div>
+
+        <div class="cert-card cert-has-doc" data-aos data-cat="internship cert" data-cert-title="Intelligent Automation Virtual Internship — SS&amp;C Blue Prism" data-cert-issuer="AICTE · EduSkills · SS&amp;C Blue Prism" data-cert-meta="Apr–Jun 2024 · 10 Weeks · Grade P · ID: 5ca21c11b9aa76336ff5e4fe51696dd9" data-cert-src="assets/certificates/aicte-eduskills-intelligent-automation-blueprism-2024.pdf">
+          <span class="cert-badge cert-badge-muted">Grade P</span>
+          <div class="cert-icon"><i class="fas fa-cogs"></i></div>
+          <h4>Intelligent Automation — SS&amp;C Blue Prism</h4>
+          <span class="cert-issuer">AICTE · EduSkills · Blue Prism</span>
+          <span class="cert-meta">Apr–Jun 2024 · 10 Weeks</span>
+          <span class="cert-id">ID: 5ca21c11b9aa7633...6dd9</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
+        </div>
+
+        <!-- Offer Letters -->
+        <div class="cert-card cert-has-doc" data-aos data-cat="offer" data-cert-title="Internship Offer Letter — AI in Cyber Security" data-cert-issuer="EduSkills · AICTE" data-cert-meta="Jun–Aug 2026 · 8 Weeks · Ref No: C17Y2026M121478133" data-cert-src="assets/certificates/eduskills-offer-letter-ai-cybersecurity-2026.pdf">
+          <span class="cert-badge cert-badge-amber">Offer Letter</span>
+          <div class="cert-icon"><i class="fas fa-file-signature"></i></div>
+          <h4>Offer Letter — AI in Cyber Security</h4>
+          <span class="cert-issuer">EduSkills · AICTE</span>
+          <span class="cert-meta">Jun–Aug 2026 · 8 Weeks</span>
+          <span class="cert-id">Ref: C17Y2026M121478133</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Letter</button>
+        </div>
+
+        <div class="cert-card cert-has-doc" data-aos data-cat="offer" data-cert-title="Internship Offer Letter — Siemens Data Science Master" data-cert-issuer="EduSkills · Siemens · AICTE" data-cert-meta="Jan–Mar 2026 · 10 Weeks · Ref No: C15Y2026M121312777" data-cert-src="assets/certificates/eduskills-offer-letter-siemens-data-science-2026.pdf">
+          <span class="cert-badge cert-badge-amber">Offer Letter</span>
+          <div class="cert-icon"><i class="fas fa-file-contract"></i></div>
+          <h4>Offer Letter — Siemens Data Science Master</h4>
+          <span class="cert-issuer">EduSkills · Siemens · AICTE</span>
+          <span class="cert-meta">Jan–Mar 2026 · 10 Weeks</span>
+          <span class="cert-id">Ref: C15Y2026M121312777</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Letter</button>
+        </div>
+
+        <!-- Existing Certifications -->
+        <div class="cert-card cert-has-doc" data-aos data-cat="cert" data-cert-title="Wipro TalentNext — Java Full Stack" data-cert-issuer="Wipro Limited · TalentNext" data-cert-meta="Jul–Oct 2026 · Digital Skills Readiness Program · Cert ID: TNext-SE-2026-J_262600125" data-cert-src="assets/certificates/wipro-talentnext-java-full-stack-2026.jpg">
+          <span class="cert-badge cert-badge-emerald">Certified</span>
+          <div class="cert-icon"><i class="fab fa-java"></i></div>
+          <h4>Wipro TalentNext — Java Full Stack</h4>
+          <span class="cert-issuer">Wipro Limited · TalentNext</span>
+          <span class="cert-meta">Jul–Oct 2026 · Readiness Program</span>
+          <span class="cert-id">ID: TNext-SE-2026-J_262600125</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
+        </div>
+        <div class="cert-card cert-has-doc" data-aos data-cat="cert" data-cert-title="Post Graduate Diploma in Computer Applications (PGDCA)" data-cert-issuer="Sri Vinayaka Computer Education, Puducherry" data-cert-meta="Aug 2021 – Aug 2022 · Grade A+ · Roll No: K 1216 · Cer. No: 2587/22" data-cert-src="assets/certificates/pgdca-sri-vinayaka-2022.jpg">
+          <span class="cert-badge cert-badge-elite">Grade A+</span>
           <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
           <h4>Post Graduate Diploma in Computer Applications</h4>
-          <span class="cert-issuer">PGDCA</span>
+          <span class="cert-issuer">Sri Vinayaka Computer Education</span>
+          <span class="cert-meta">Aug 2021 – Aug 2022 · Roll: K 1216</span>
+          <span class="cert-id">Cer. No: 2587/22</span>
+          <button class="cert-view-btn" type="button"><i class="fas fa-eye"></i> View Certificate</button>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- Certificate Viewer Modal -->
+  <div class="cert-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="cert-modal-backdrop" id="cert-modal-backdrop"></div>
+    <div class="cert-modal-dialog">
+      <div class="cert-modal-header">
+        <div class="cert-modal-heading">
+          <span class="cert-modal-issuer" id="cert-modal-issuer"></span>
+          <h3 id="cert-modal-title">Certificate Preview</h3>
+          <p class="cert-modal-meta" id="cert-modal-meta"></p>
+        </div>
+        <div class="cert-modal-actions">
+          <a class="cert-modal-action" id="cert-modal-open" href="#" target="_blank" rel="noopener noreferrer" title="Open in new tab">
+            <i class="fas fa-external-link-alt"></i> <span>Open</span>
+          </a>
+          <a class="cert-modal-action cert-modal-download" id="cert-modal-download" href="#" download title="Download PDF">
+            <i class="fas fa-download"></i> <span>Download</span>
+          </a>
+          <button class="cert-modal-close" id="cert-modal-close" type="button" aria-label="Close certificate preview">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+      </div>
+      <div class="cert-modal-body">
+        <iframe id="cert-modal-frame" title="Certificate preview" src="about:blank"></iframe>
+        <img id="cert-modal-image" alt="Certificate preview" hidden />
+      </div>
+    </div>
+  </div>
 
   <!-- Contact Section -->
   <section class="section section-alt" id="contact">
@@ -1276,6 +1420,6 @@
     <i class="fas fa-chevron-up"></i>
   </button>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>

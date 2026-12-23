@@ -621,3 +621,99 @@
   });
 })();
 
+/* ===================================================
+   17. CERTIFICATIONS FILTER & PDF VIEWER MODAL
+   =================================================== */
+(function initCertifications() {
+  const filterBtns = document.querySelectorAll('.cert-filter-btn');
+  const certCards  = document.querySelectorAll('#certs-grid .cert-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filter = btn.dataset.filter;
+      certCards.forEach(card => {
+        const cats = (card.dataset.cat || '').split(/\s+/);
+        const show = filter === 'all' || cats.includes(filter);
+        if (show) {
+          card.style.display = '';
+          requestAnimationFrame(() => {
+            card.style.opacity = '1';
+            card.style.transform = '';
+          });
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  const modal       = document.getElementById('cert-modal');
+  const backdrop    = document.getElementById('cert-modal-backdrop');
+  const closeBtn    = document.getElementById('cert-modal-close');
+  const titleEl     = document.getElementById('cert-modal-title');
+  const issuerEl    = document.getElementById('cert-modal-issuer');
+  const metaEl      = document.getElementById('cert-modal-meta');
+  const frameEl     = document.getElementById('cert-modal-frame');
+  const imageEl     = document.getElementById('cert-modal-image');
+  const openLink    = document.getElementById('cert-modal-open');
+  const downloadBtn = document.getElementById('cert-modal-download');
+
+  if (!modal || !frameEl) return;
+
+  function openCertModal(card) {
+    const src = card.dataset.certSrc;
+    if (!src) return;
+
+    const isImage = /\.(png|jpe?g|webp|gif)(\?.*)?$/i.test(src);
+
+    titleEl.textContent  = card.dataset.certTitle || 'Certificate Preview';
+    issuerEl.textContent = card.dataset.certIssuer || '';
+    metaEl.textContent   = card.dataset.certMeta || '';
+    openLink.href        = src;
+    downloadBtn.href     = src;
+
+    if (isImage && imageEl) {
+      frameEl.hidden = true;
+      frameEl.src    = 'about:blank';
+      imageEl.src    = src;
+      imageEl.alt    = card.dataset.certTitle || 'Certificate preview';
+      imageEl.hidden = false;
+    } else {
+      if (imageEl) {
+        imageEl.hidden = true;
+        imageEl.src    = '';
+      }
+      frameEl.hidden = false;
+      frameEl.src    = src + '#view=FitH';
+    }
+
+    modal.hidden = false;
+    document.body.classList.add('cert-modal-open');
+    closeBtn.focus();
+  }
+
+  function closeCertModal() {
+    modal.hidden = true;
+    document.body.classList.remove('cert-modal-open');
+    frameEl.src = 'about:blank';
+    if (imageEl) {
+      imageEl.hidden = true;
+      imageEl.src    = '';
+    }
+  }
+
+  certCards.forEach(card => {
+    if (!card.dataset.certSrc) return;
+    card.addEventListener('click', () => openCertModal(card));
+  });
+
+  closeBtn.addEventListener('click', closeCertModal);
+  backdrop.addEventListener('click', closeCertModal);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !modal.hidden) closeCertModal();
+  });
+})();
+
