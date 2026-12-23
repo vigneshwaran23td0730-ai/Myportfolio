@@ -372,11 +372,11 @@
   if (!loader) return;
 
   const stages = [
-    'Booting Full-Stack Architecture...',
-    'Loading PyTorch & AI/ML Inference Core...',
-    'Syncing APIs & Production Telemetry...',
-    'Calibrating Interactive Visual Matrix...',
-    'Launching Vigneshwaran V Portfolio',
+    'Loading Healthcare AI & Full-Stack Builds...',
+    'Packing PyTorch, Cloud & Cybersecurity Work...',
+    'Fetching 12 Verified Certifications & Awards...',
+    'Connecting Leadership & Community Roles...',
+    "Welcome to Vigneshwaran V's Digital Space",
   ];
 
   let progress = 0, stageIdx = -1;
