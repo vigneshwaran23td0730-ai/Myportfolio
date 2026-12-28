@@ -616,6 +616,12 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   padding: .3rem .75rem;
   border-radius: var(--radius-full);
   border: 1px solid rgba(0, 245, 160, 0.35);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.pcf-profile-info {
+  text-align: left;
+  min-width: 0;
 }
 .live-dot {
   width: 6px; height: 6px;
@@ -2511,10 +2517,20 @@ body.cursor-hovered #cursor-dot {
    RESPONSIVE STYLES
    =================================================== */
 @media (max-width: 1080px) {
+  .hero {
+    padding: 96px 1.5rem 64px;
+  }
   .hero-content {
     grid-template-columns: 1fr;
     text-align: center;
-    gap: 3.5rem;
+    gap: 2.25rem;
+  }
+  .hero-visual {
+    order: -1;
+    justify-content: center;
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
   }
   .hero-text {
     display: flex;
@@ -2522,6 +2538,9 @@ body.cursor-hovered #cursor-dot {
     align-items: center;
   }
   .hero-name {
+    justify-content: center;
+  }
+  .hero-typewriter {
     justify-content: center;
   }
   .hero-desc {
@@ -2533,10 +2552,8 @@ body.cursor-hovered #cursor-dot {
   .hero-cta {
     justify-content: center;
   }
-  .hero-visual {
-    justify-content: center;
-    max-width: 440px;
-    margin: 0 auto;
+  .scroll-indicator {
+    display: none;
   }
   .about-grid { grid-template-columns: 1fr; gap: 3rem; }
   .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
@@ -2544,7 +2561,14 @@ body.cursor-hovered #cursor-dot {
 }
 
 @media (max-width: 768px) {
-  .section { padding: 80px 1.25rem; }
+  .section { padding: 72px 1.15rem; }
+
+  .navbar {
+    padding: 0 1.15rem;
+  }
+  .nav-logo {
+    font-size: 1rem;
+  }
 
   .nav-links {
     position: fixed;
@@ -2564,21 +2588,77 @@ body.cursor-hovered #cursor-dot {
   .hamburger { display: flex; }
   .nav-resume-btn { display: none; }
 
-  .portrait-card-container { max-width: 340px; }
+  .hero {
+    min-height: auto;
+    padding: 92px 1.15rem 56px;
+  }
+  .hero-content {
+    gap: 1.75rem;
+  }
+  .hero-badge {
+    font-size: .74rem;
+    padding: .38rem .9rem;
+    margin-bottom: 1rem;
+  }
+  .hero-typewriter {
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+  }
+  .hero-desc {
+    font-size: .94rem;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .95rem 1.1rem;
+    width: 100%;
+    max-width: 360px;
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    background: rgba(15, 23, 42, 0.48);
+    border: 1px solid var(--clr-border);
+    margin-bottom: 1.6rem;
+  }
+  .stat-item {
+    text-align: center;
+  }
+  .stat-num {
+    font-size: 1.45rem;
+  }
+  .stat-divider {
+    display: none;
+  }
+  .hero-cta {
+    margin-bottom: 1.5rem;
+  }
+
+  .portrait-card-container { max-width: 330px; }
+  .portrait-glass-card { padding: 1rem; }
+  .portrait-image-frame { height: 300px; }
+  .cert-filter-bar { gap: .5rem; }
+  .cert-filter-btn { padding: .45rem .95rem; font-size: .78rem; }
   .about-details { grid-template-columns: 1fr; }
   .about-cards { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
   .certs-grid { grid-template-columns: repeat(2, 1fr); }
   .leadership-grid { grid-template-columns: 1fr; }
   .footer-top { flex-direction: column; align-items: flex-start; }
+  .back-to-top { bottom: 1.15rem; right: 1.15rem; width: 42px; height: 42px; }
 }
 
 @media (max-width: 480px) {
-  .hero-name { font-size: 2.6rem; }
-  .hero-cta { flex-direction: column; width: 100%; }
-  .btn { width: 100%; justify-content: center; }
-  .portrait-card-container { max-width: 290px; }
-  .portrait-image-frame { height: 280px; }
+  .hero-name { font-size: 2.35rem; gap: .35rem; }
+  .hero-cta { flex-direction: column; width: 100%; max-width: 320px; }
+  .btn { width: 100%; justify-content: center; padding: .75rem 1.4rem; }
+  .portrait-card-container { max-width: 100%; }
+  .portrait-image-frame { height: 290px; }
+  .portrait-location-tag { font-size: .68rem; padding: .18rem .55rem; }
+  .portrait-card-footer { gap: .65rem; }
+  .pcf-name { font-size: 1rem; }
+  .pcf-role { font-size: .72rem; }
+  .pcf-status-pill { font-size: .68rem; padding: .28rem .62rem; }
   .certs-grid { grid-template-columns: 1fr; }
   .ach-card { flex-direction: column; }
   .contact-form-wrap { padding: 1.6rem; }
