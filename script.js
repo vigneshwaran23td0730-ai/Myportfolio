@@ -374,7 +374,7 @@
   const stages = [
     'Loading Healthcare AI & Full-Stack Builds...',
     'Packing PyTorch, Cloud & Cybersecurity Work...',
-    'Fetching 12 Verified Certifications & Awards...',
+    'Fetching 13 Verified Certifications & Awards...',
     'Connecting Leadership & Community Roles...',
     "Welcome to Vigneshwaran V's Digital Space",
   ];
