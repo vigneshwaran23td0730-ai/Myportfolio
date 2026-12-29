@@ -152,7 +152,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1.35rem;
 }
 
 .nav-link {
@@ -162,6 +162,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   transition: color .3s var(--ease);
   position: relative;
   padding: .3rem 0;
+  white-space: nowrap;
 }
 .nav-link::after {
   content: '';
@@ -2517,6 +2518,15 @@ body.cursor-hovered #cursor-dot {
    RESPONSIVE STYLES
    =================================================== */
 @media (max-width: 1080px) {
+  .navbar {
+    padding: 0 1.25rem;
+  }
+  .nav-links {
+    gap: .9rem;
+  }
+  .nav-link {
+    font-size: .82rem;
+  }
   .hero {
     padding: 96px 1.5rem 64px;
   }
